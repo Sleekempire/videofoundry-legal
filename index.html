@@ -1,9 +1,152 @@
-<!doctype html>
-<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>VideoFoundry — Vaezth Media</title>
-<style>body{max-width:720px;margin:60px auto;padding:0 20px;font:16px/1.6 system-ui,sans-serif;color:#1b2634}a{color:#06796f;font-weight:600}</style></head>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>VideoFoundry — AI Video Creation & Direct Publishing Studio</title>
+  <meta name="description" content="VideoFoundry is a desktop creator studio by Vaezth Media for generating narrated 1080p short-form and long-form videos with word-synced captions and direct publishing to YouTube and TikTok." />
+  <style>
+    :root { --bg: #0b1120; --card: #111827; --border: #1f2937; --text: #f8fafc; --muted: #94a3b8; --accent: #10b981; --accent2: #38bdf8; }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; background: var(--bg); color: var(--text); line-height: 1.6; }
+    a { color: var(--accent2); text-decoration: none; }
+    header { max-width: 1120px; margin: 0 auto; padding: 20px 24px; display: flex; justify-content: space-between; align-items: center; border-bottom: 1px solid var(--border); }
+    .brand { display: flex; align-items: center; gap: 12px; font-weight: 800; font-size: 20px; color: #fff; }
+    .brand img { width: 38px; height: 38px; border-radius: 10px; }
+    nav { display: flex; gap: 22px; font-size: 14px; }
+    nav a { color: var(--muted); font-weight: 500; }
+    nav a:hover { color: #fff; }
+    .hero { max-width: 1120px; margin: 0 auto; padding: 64px 24px 48px; text-align: center; }
+    .badge { display: inline-block; background: rgba(16,185,129,0.14); color: var(--accent); border: 1px solid rgba(16,185,129,0.35); padding: 5px 14px; border-radius: 999px; font-size: 13px; font-weight: 600; margin-bottom: 18px; }
+    h1 { font-size: clamp(32px, 5vw, 54px); line-height: 1.12; font-weight: 800; max-width: 820px; margin: 0 auto 18px; }
+    .lead { color: var(--muted); font-size: 18px; max-width: 680px; margin: 0 auto 30px; }
+    .cta-row { display: flex; gap: 14px; justify-content: center; flex-wrap: wrap; margin-bottom: 44px; }
+    .btn { padding: 13px 26px; border-radius: 10px; font-weight: 700; font-size: 15px; display: inline-block; }
+    .btn-primary { background: var(--accent); color: #052e16; }
+    .btn-secondary { background: var(--card); color: #fff; border: 1px solid var(--border); }
+    .preview-frame { max-width: 980px; margin: 0 auto; border-radius: 16px; overflow: hidden; border: 1px solid var(--border); box-shadow: 0 24px 60px rgba(0,0,0,0.5); }
+    .preview-frame img { width: 100%; display: block; }
+    section { max-width: 1120px; margin: 0 auto; padding: 64px 24px; }
+    h2 { font-size: 30px; font-weight: 800; margin-bottom: 12px; }
+    .sub { color: var(--muted); margin-bottom: 32px; max-width: 680px; }
+    .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 20px; }
+    .card { background: var(--card); border: 1px solid var(--border); border-radius: 14px; padding: 24px; }
+    .card h3 { font-size: 18px; margin-bottom: 8px; color: #fff; }
+    .card p { color: var(--muted); font-size: 14px; }
+    .two-col { display: grid; grid-template-columns: repeat(auto-fit, minmax(320px, 1fr)); gap: 28px; align-items: center; }
+    .steps { list-style: none; display: grid; gap: 16px; }
+    .steps li { background: var(--card); border: 1px solid var(--border); border-radius: 12px; padding: 16px 20px; }
+    .steps strong { color: var(--accent); display: block; margin-bottom: 4px; }
+    .download-box { background: linear-gradient(135deg, #0f172a, #111827); border: 1px solid #334155; border-radius: 16px; padding: 36px; display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 24px; }
+    footer { border-top: 1px solid var(--border); padding: 36px 24px; text-align: center; color: var(--muted); font-size: 14px; }
+    footer .links { display: flex; justify-content: center; gap: 22px; margin-bottom: 12px; flex-wrap: wrap; }
+  </style>
+</head>
 <body>
-<h1>VideoFoundry — Vaezth Media</h1>
-<p>Local desktop studio for creating original financial storytelling videos and publishing to authorized Vaezth Media creator accounts on YouTube and TikTok.</p>
-<p><a href="terms.html">Terms of Service</a> &middot; <a href="privacy.html">Privacy Policy</a></p>
-<p><small>Contact: vaezyth@gmail.com</small></p>
-</body></html>
+  <header>
+    <div class="brand">
+      <img src="logo.png" alt="VideoFoundry logo" onerror="this.style.display='none'" />
+      <span>VideoFoundry</span>
+    </div>
+    <nav>
+      <a href="#features">Features</a>
+      <a href="#tiktok-workflow">TikTok &amp; YouTube</a>
+      <a href="#download">Download</a>
+      <a href="terms.html">Terms</a>
+      <a href="privacy.html">Privacy</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="badge">Desktop Creator Studio · v1.2 · Built by Vaezth Media</div>
+      <h1>Create, Narrate &amp; Publish 1080p Creator Videos From One Studio</h1>
+      <p class="lead">
+        VideoFoundry is a desktop video production workspace that turns original scripts into 1080p vertical Shorts (9:16) and widescreen videos (16:9) with neural voiceover, word-synced karaoke captions, background music mixing, and direct publishing to YouTube and TikTok.
+      </p>
+      <div class="cta-row">
+        <a class="btn btn-primary" href="#download">Download Desktop App</a>
+        <a class="btn btn-secondary" href="#tiktok-workflow">See Publishing Flow</a>
+      </div>
+      <div class="preview-frame">
+        <img src="studio-preview.png" alt="VideoFoundry Desktop Studio Interface" />
+      </div>
+    </section>
+
+    <section id="features">
+      <h2>Everything Creators Need in One Local Workspace</h2>
+      <p class="sub">Designed for solo creators and media studios producing educational and storytelling videos with full creative control.</p>
+      <div class="grid">
+        <div class="card">
+          <h3>9:16 Shorts &amp; 16:9 Long-Form</h3>
+          <p>Render crisp 1080×1920 vertical videos for TikTok and YouTube Shorts or 1920×1080 widescreen videos with smooth scene transitions.</p>
+        </div>
+        <div class="card">
+          <h3>Consistent Scene Art &amp; Stock Media</h3>
+          <p>Pair each script scene with consistent stylized character illustrations, local clips, or royalty-free stock footage with motion framing.</p>
+        </div>
+        <div class="card">
+          <h3>Neural Voiceover &amp; Synced Captions</h3>
+          <p>Generate natural narration with word-level timestamps, automatic music ducking, sound transitions, and customizable karaoke subtitles.</p>
+        </div>
+        <div class="card">
+          <h3>Multi-Channel Direct Publishing</h3>
+          <p>Connect your authorized YouTube and TikTok accounts via official OAuth to review captions, choose privacy settings, and publish directly.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="tiktok-workflow">
+      <h2>Official TikTok &amp; YouTube Integration</h2>
+      <p class="sub">VideoFoundry uses official OAuth 2.0 flows so creators remain in full control of their accounts, captions, and visibility settings.</p>
+      <div class="two-col">
+        <ul class="steps">
+          <li>
+            <strong>1. Sign in with TikTok (Login Kit · user.info.basic)</strong>
+            Creators authorize their TikTok profile inside VideoFoundry via OAuth 2.0 and see their connected display name before publishing.
+          </li>
+          <li>
+            <strong>2. Review Video, Caption &amp; Privacy Controls</strong>
+            Select any rendered 1080p MP4 from the local library, customize the caption and hashtags, and choose Direct Post or Send to TikTok Drafts.
+          </li>
+          <li>
+            <strong>3. Publish via Content Posting API (video.upload &amp; video.publish)</strong>
+            Upload finished creator videos directly to the authorized TikTok account or Inbox with real-time status confirmation.
+          </li>
+        </ul>
+        <div class="preview-frame">
+          <img src="publish-preview.png" alt="VideoFoundry Connected Channels and Publishing Panel" />
+        </div>
+      </div>
+    </section>
+
+    <section id="download">
+      <div class="download-box">
+        <div>
+          <h2>Get VideoFoundry Desktop v1.2</h2>
+          <p style="color: var(--muted); max-width: 560px; margin-top: 8px;">
+            Runs locally on Windows 10/11 and macOS (Python 3.11+ &amp; FFmpeg). Your scripts, rendered videos, and OAuth tokens stay securely on your own machine.
+          </p>
+          <p style="color: var(--muted); font-size: 13px; margin-top: 10px;">
+            Need access or support? Email <a href="mailto:vaezyth@gmail.com">vaezyth@gmail.com</a>.
+          </p>
+        </div>
+        <div style="display:flex; flex-direction:column; gap:10px; min-width:220px;">
+          <a class="btn btn-primary" style="text-align:center;" href="mailto:vaezyth@gmail.com?subject=VideoFoundry%20Desktop%20Download%20Access">Request Desktop Installer</a>
+          <a class="btn btn-secondary" style="text-align:center;" href="privacy.html">Read Privacy &amp; Data Policy</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="links">
+      <a href="index.html">Home</a>
+      <a href="terms.html">Terms of Service</a>
+      <a href="privacy.html">Privacy Policy</a>
+      <a href="mailto:vaezyth@gmail.com">Contact Support</a>
+    </div>
+    <p>&copy; 2026 VideoFoundry · Operated by Vaezth Media. All rights reserved.</p>
+  </footer>
+</body>
+</html>
